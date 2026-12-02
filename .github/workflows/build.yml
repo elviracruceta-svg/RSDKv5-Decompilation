@@ -1,6 +1,6 @@
 name: Build RSDKv5 + U
 
-on:
+on:workflow_dispatch
   push:
     paths:
       - android/**
